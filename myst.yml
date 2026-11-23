@@ -1,0 +1,64 @@
+version: 1
+
+# Converted from Zenodo record 16874672 (https://zenodo.org/records/16874672).
+project:
+  id: isp-karapetian-2023-wildfires-angola
+  title: "Largest wildfires in Angola: Correlation of vegetation and meteorological variables with wildfire intensity"
+  doi: 10.5281/zenodo.16874672
+  date: 2024-04-14
+  authors:
+  - name:
+      given: "Agnessa"
+      family: "Karapetian"
+    orcid: 0000-0002-4853-7187
+    affiliations:
+    - "Freie Universität Berlin"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Kamil"
+      family: "Vlcek"
+    orcid: 0000-0001-7152-3093
+    affiliations:
+    - "Czech Academy of Sciences, Institute of Physiology"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Carolina"
+      family: "Temporão"
+    affiliations:
+    - "Donders Institute for Brain, Cognition and Behaviour"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Hatice"
+      family: "Busra Gokbunar"
+    affiliations:
+    - "Rhine-Waal University of Applied Sciences"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Sedem"
+      family: "Buabassah"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Brittany"
+      family: "Engle"
+    affiliations:
+    - "Technical University of Munich"
+    # roles: from the CRediT sheet
+  keywords:
+  - "EARTH SCIENCE"
+  - "CLIMATE INDICATORS"
+  - "ATMOSPHERIC/OCEAN INDICATORS"
+  github: https://github.com/impact-scholars/karapetian-2023-wildfires-angola
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/KJkgIhMwrvc?feature=shared
+  - file: "CISP-Largest-Wildfires-In-Angola-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/KJkgIhMwrvc?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: climatematch-2023
