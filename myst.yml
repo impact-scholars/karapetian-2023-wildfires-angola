@@ -1,33 +1,70 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 16874672 (https://zenodo.org/records/16874672), the 2025-08 corrected
+# version: manuscript PDF, figures, summary figure, contributors table and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-karapetian-2023-wildfires-angola
+  title: "Largest wildfires in Angola: Correlation of Vegetation and Meteorological Variables with Wildfire Intensity"
+  doi: 10.5281/zenodo.16874672
+  date: 2024-04-14
+  authors:
+  - name:
+      given: Agnessa
+      family: Karapetian
+    orcid: 0000-0002-4853-7187
+    email: agnessakarapetian@gmail.com
+    corresponding: true
+    affiliations:
+    - Freie Universität Berlin
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Kamil
+      family: Vlcek
+    orcid: 0000-0001-7152-3093
+    email: kamil.vlcek@fgu.cas.cz
+    corresponding: true
+    affiliations:
+    - Institute of Physiology, Czech Academy of Sciences
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Carolina
+      family: Temporão
+    email: Ana.Temporao@radboudumc.nl
+    corresponding: true
+    affiliations:
+    - Donders Institute for Brain, Cognition and Behaviour
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Hatice Busra
+      family: Gokbunar
+    affiliations:
+    - Rhine-Waal University of Applied Sciences
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software]
+  - name:
+      given: Brittany
+      family: Engle
+    affiliations:
+    - Technical University of Munich
+    roles: [Conceptualization, Data curation, Funding acquisition, Project administration, Resources, Supervision, Writing - review & editing]
+  - name:
+      given: Sedem
+      family: Buabassah
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Software]
+  keywords:
+  - EARTH SCIENCE
+  - CLIMATE INDICATORS
+  - ATMOSPHERIC/OCEAN INDICATORS
   github: https://github.com/impact-scholars/karapetian-2023-wildfires-angola
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/KJkgIhMwrvc?feature=shared
+  - file: CISP-Largest-Wildfires-In-Angola-Code.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/KJkgIhMwrvc?feature=shared
     oaktree-sapling:
       edition: climatematch-2023
