@@ -5,6 +5,10 @@ abstract: |
   Wildfires have significant impacts on biodiversity and their effects have been exacerbated in recent times by global warming. In the present study, we investigated the relationship between wildfire intensity and meteorological variables as a function of vegetation type in Angola, focusing on the largest wildfires in 2020. We used the Globfire, MODIS Surface Reflectance, ERA5-Land, and CHIRPS data to analyze wildfire severity measured by its differenced normalized burn ratio (dNBR), duration, and burnt area, and their correlations with normalized difference vegetation index (NDVI), temperature, precipitation, and wind speed. Our results show significant positive correlations between all measures of fire severity. In general, wildfire severity was positively correlated with pre-fire NDVI and, except for forests, negatively correlated with wind speed. Future studies can build on these results to develop predictive models for mitigation and rapid response to wildfires.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/16874672>.
+:::
+
 # Introduction
 
 Wildfires pose significant risks to life [@divirgilio2019] and have considerable economic, social, and environmental impacts (Bowman et al., 2017). Africa is by far the most affected continent, with around 70% of the global burnt areas [@vanderwerf2010]. According to the sixth IPCC Assessment Report, over the last century, climate conditions promoting wildfires have become more probable and will likely be more frequent at higher levels of global warming in some regions [@ranasinghe2021]. Considering the urgent need for wildfire adaptation and mitigation strategies, it is imperative to identify the factors that contribute to wildfire intensity.
